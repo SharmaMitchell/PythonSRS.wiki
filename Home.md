@@ -1,4 +1,3 @@
-Welcome to the PythonSRS wiki!
 **About the project:**
 This is an SRS (Spaced Repetition System) that I created over a weekend. The project currently (as of 1/1/2022) allows a user to access & review words from a "deck" stored in a simple tsv file. I recently added a feature which tracks a users "word familiarity" by keeping & updating a "score" associated with each word in the tsv file. Low familiarity words are prioritized during review. I've also added a feature which allows users to add words to their "deck" within the program, without having to access the tsv file manually.
 
